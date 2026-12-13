@@ -2,3 +2,6 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 build/
+
+# Claude Code project notes: local only, never pushed
+CLAUDE.md
